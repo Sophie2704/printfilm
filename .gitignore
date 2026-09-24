@@ -2,7 +2,6 @@
 .DS_Store
 Thumbs.db
 .idea/
-.vscode/
 *.swp
 *~
 
@@ -29,8 +28,6 @@ backend/.venv/
 venv/
 
 # Secrets & local env（仅允许 *.example 与 frontend/.env.production）
-.env
-.env.*
 !.env.example
 !.env.*.example
 !**/.env.example
@@ -79,3 +76,9 @@ frontend/dist/
 .claude/
 .cursor/
 .work/
+branch_structure.json
+temp_auto_push.bat
+temp_interactive_push.bat
+.gitignore
+config.bat
+node_modules

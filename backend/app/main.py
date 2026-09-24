@@ -322,6 +322,8 @@ async def health() -> dict:
     s = reload_settings()
     from app.database import pool_status
 
+import utils.transport
+import utils.session
     runtime = runtime_summary()
     runtime_ok = bool(runtime.get("healthy"))
     return {
